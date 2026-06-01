@@ -1,0 +1,10 @@
+streamlit
+requests
+beautifulsoup4
+langchain
+langchain-community
+sentence-transformers
+faiss-cpu
+ollama
+cloudscraper
+playwright
