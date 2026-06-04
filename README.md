@@ -1,4 +1,4 @@
-# WebInsight AI
+# RAG-Powered Website Chatbot
 
 ## Intelligent Website Analysis and Question Answering using Retrieval-Augmented Generation (RAG)
 
